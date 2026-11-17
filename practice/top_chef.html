@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>chill bar shop</title>
+  <style>
+
+.striped-divider {
+  width: 100%;
+  height: 24px;
+  border: 2px solid navy;
+  border-radius: 0;
+  box-sizing: border-box;
+  background: repeating-linear-gradient( 45deg, pink, pink 12px, 
+    lemonchiffon 12px, lemonchiffon 24px );
+    background-size: auto;
+  background-size: 34px 34px;
+  animation: moveStripes 4.0s linear infinite;
+}
+
+@keyframes moveStripes {
+    {
+  background-position: 0 0;
+}
+100% {
+  background-position: 34px 0;
+}
+}
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: system-ui, sans-serif; max-width: 1100px; margin: 0 auto; }
+    img { display: block; width: 100%; background: #ddd; }
+    h1 { 
+ transform: skewX(45deg);
+        font-size: 2rem; margin-bottom: 0.5rem; }
+    h2 { font-size: 1.5rem; margin-bottom: 0.5rem; }
+    p { color: #555; line-height: 1.6; margin-bottom: 0.5rem; }
+    button { padding: 0.5rem 1.5rem; border: none; border-radius: 5px; background: #333; color: #fff; cursor: pointer; }
+    nav { display: flex; gap: 1rem; }
+    nav a { text-decoration: none; color: inherit; }
+    /* Layout */
+    .c1 {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 1rem;
+    }
+    .c2 {
+      height: 2.5rem;
+      width: 2.5rem;
+    }
+    .c3 {
+      padding: 1rem;
+    }
+    .c4 {
+      aspect-ratio: 8 / 3;
+    }
+    .c5 {
+      padding: 2rem;
+      background-color: #ed8ab3;
+    }
+    .c6 {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 1rem;
+      padding: 2rem;
+      background-image: linear-gradient(to bottom, pink, lemonchiffon);
+    }
+    .c7 {
+      padding: 1rem;
+    }
+    .c8 {
+      width: 65%;
+      aspect-ratio: 4 / 3;
+    }
+    .c9 {
+      padding: 1rem;
+    }
+    .c10 {
+      width: 65%;
+      aspect-ratio: 4 / 3;
+    }
+    .c11 {
+      padding: 1rem;
+    }
+    .c12 {
+      width: 65%;
+      aspect-ratio: 4 / 3;
+    }
+    .c13 {
+      padding: 1rem;
+    }
+    .c14 {
+      width: 65%;
+      aspect-ratio: 4 / 3;
+    }
+    .c15 {
+      padding: 2rem;
+       transform: skewX(20deg);
+    }
+    .c16 {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 1rem;
+    }
+  </style>
+</head>
+<body>
+<header class="c1">
+  <img src="placeholder.jpg" alt="" class="c2">
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">About</a>
+    <a href="#">Games</a>
+    <a href="#">Prizes</a>
+    <a href="#">Contents</a>
+  </nav>
+</header>
+<main class="c3">
+  <section>
+    <img src="placeholder.jpg" alt="" class="c4">
+    <div class="c5">
+      <h1>Top Your Adventure With A Cold Treat!</h1>
+      <p> Chilblain Arcade is home to only the most refreshing of
+      desserts best served cold! Check out our catalogue!</p>
+      <button>Full Menu</button> 
+  </section>
+ <div="striped-divider"></div>
+  <section class="c6">
+    <div class="c7">
+  <h2>See Our Latest Deals!</h2>
+  <br> 
+  <h3>Strawberry-Lime Deluxe</h3>
+      <img src="placeholder.jpg" alt="" class="c8">
+    </div>
+    <div class="c9">
+      <h3>Electric-Blue Raspberry</h3>
+      <img src="placeholder.jpg" alt="" class="c10">
+    </div>
+    <div class="c11">
+      <h3>Pixelated Peach</h3>
+      <img src="placeholder.jpg" alt="" class="c12">
+    </div>
+    <div class="c13">
+      <h3>Raging Fruit Punch</h3>
+      <img src="placeholder.jpg" alt="" class="c14">
+    </div>
+  </section>
+  <section class="c15">
+    <h2>Chilblain Arcade</h2>
+    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed</p>
+    <button>Contact Us</button>
+  </section>
+</main>
+  <script>
+  (function() {
+    var s = document.createElement("script");
+    s.src = "https://cdn.jsdelivr.net/gh/gracehoppercenter/validate@1.0.5/validate.js";
+    s.async = false;
+    document.head.appendChild(s);
+  })();
+  </script>
+</body>
+</html>
