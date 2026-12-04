@@ -5,9 +5,16 @@
 
   All of your CSS goes in this file.
 */
-
+#disclaimer {
+   background-color: navy;
+    padding-top; 30px;
+}
+#skip-link a
+    {
+    font-size: 2px;
+    }
 body {
-	background: beige;
+	background-image: linear-gradient(to bottom, beige,red);
 }
 
 body p {
@@ -65,17 +72,21 @@ nav a{
       transition: 0.3s;
     }
 
-#utility-nav ul
+#utility-nav ul, a
 {
     display: flex;
     justify-content: space-between;
     list-style: none;
-    background-color: #17ff3e;
     padding: 12px;
     border-radius: 15px;
     margin: 12px;
+    text-decoration: none;
 }
-
+.quick-link-list
+{
+    display: flex;
+    justify-content: space-between;
+}
 img
 {
 }
